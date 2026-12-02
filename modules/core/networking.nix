@@ -2,7 +2,8 @@
   networking.networkmanager.enable = true;
   networking.hostName = "notebook";
   boot.kernel.sysctl."net.ipv4.ip_forward" = 1;
-  networking.wireless.enable = true;
+  networking.wireless.enable = false;
+	networking.nameservers = ["1.1.1.1" "8.8.8.8"];
   networking.firewall = {
     enable = true;
     trustedInterfaces = ["enp1s0"];
