@@ -15,5 +15,6 @@
 		./autorandr.nix
 		./zoxide.nix
 		./prism.nix
+		./steam.nix
 	];
 }

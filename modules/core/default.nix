@@ -10,5 +10,6 @@
 		./cursor.nix
 		./autorandr-services.nix
 		./displayManager.nix
+		./bluethoot.nix
 	];
 }

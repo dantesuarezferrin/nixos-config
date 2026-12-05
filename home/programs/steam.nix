@@ -1,3 +1,6 @@
+{ pkgs, ... }:
 {
-	programs.steam.enable = true;
+	home.packages = [
+		pkgs.steam
+	];
 }
