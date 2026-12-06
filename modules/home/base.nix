@@ -1,0 +1,15 @@
+{ config, pkgs, username, ... }:
+{
+    home.username = username;
+    home.homeDirectory = "/home/${username}";
+    home.stateVersion = "26.11";
+
+    programs.home-manager.enable = true;
+
+    home.packages = with pkgs; [
+        ripgrep
+        fd
+        fzf
+        zathura
+    ];
+}
