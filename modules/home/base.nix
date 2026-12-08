@@ -1,4 +1,4 @@
-{ config, pkgs, username, ... }:
+{ inputs, pkgs, username, ... }:
 {
     home.username = username;
     home.homeDirectory = "/home/${username}";
@@ -14,6 +14,7 @@
         brightnessctl
         pamixer
         swaybg
+        inputs.devenv.packages.${pkgs.stdenv.hostPlatform.system}.default
     ];
     
 }
