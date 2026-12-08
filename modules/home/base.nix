@@ -17,4 +17,8 @@
         inputs.devenv.packages.${pkgs.stdenv.hostPlatform.system}.default
     ];
     
+    programs.direnv = {
+        enable = true;
+        nix-direnv.enable = true;
+    };
 }
