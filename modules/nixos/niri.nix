@@ -1,7 +1,5 @@
 { config, pkgs, inputs, ... }:
 {
-    imports = [ inputs.niri.nixosModules.niri ];
-    
     programs.niri.enable = true;
 
     services.greetd = {
@@ -14,7 +12,10 @@
 
     xdg.portal = {
         enable = true;
-        extraPortals = [ pkgs.xdg-desktop-portal-gnome pkgs.xdg-desktop-portal-gtk ];
+        extraPortals = [ 
+            pkgs.xdg-desktop-portal-gnome 
+            pkgs.xdg-desktop-portal-gtk 
+        ];
     };
 
     hardware.graphics.enable = true;

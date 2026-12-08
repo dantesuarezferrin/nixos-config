@@ -16,6 +16,10 @@
         
         nixvim = {
             url = "github:nix-community/nixvim";
+        };
+
+        helium = {
+            url = "github:AlvaroParker/helium-nix";
             inputs.nixpkgs.follows = "nixpkgs";
         };
     };
@@ -39,7 +43,8 @@
                     ./hosts/${hostname}/hardware-configuration.nix
                     ./hosts/${hostname}/default.nix
                     ./modules/nixos/base.nix
-                    (nixpkgs.lib.mkIf hasWayland ./modules/nixos/niri.nix)
+                    ./modules/nixos/niri.nix
+                    ./modules/nixos/bluetooth.nix
                     
                     home-manager.nixosModules.home-manager 
                     {
@@ -56,15 +61,20 @@
                                 ./modules/home/wezterm.nix
                                 ./modules/home/tmux.nix
                                 ./modules/home/neovim.nix
-                                (nixpkgs.lib.mkIf hasWayland ./modules/home/niri.nix)
+                                ./modules/home/git.nix
+                                ./modules/home/browser.nix
+                            ] ++ nixpkgs.lib.optionals hasWayland [
+                              ./modules/home/niri.nix
+                              ./modules/home/waybar.nix
+                              ./modules/home/fuzzel.nix
                             ];
                         };
                     }
-                ];
+                ] ++ nixpkgs.lib.optional hasWayland ./modules/nixos/niri.nix;
 
               };
         in {
-            nixosConfiguration = {
+            nixosConfigurations = {
                 latitude-3400 = mkHost {
                     hostname = "latitude-3400";
                     hasWayland = true;

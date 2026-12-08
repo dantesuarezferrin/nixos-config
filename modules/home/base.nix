@@ -11,5 +11,9 @@
         fd
         fzf
         zathura
+        brightnessctl
+        pamixer
+        swaybg
     ];
+    
 }
