@@ -17,8 +17,15 @@
         inputs.devenv.packages.${pkgs.stdenv.hostPlatform.system}.default
     ];
     
+    programs.bash.enable = true;
+
     programs.direnv = {
         enable = true;
         nix-direnv.enable = true;
+        config = {
+            global = {
+                log_filter = "^direnv: export ";
+            };
+        };
     };
 }
