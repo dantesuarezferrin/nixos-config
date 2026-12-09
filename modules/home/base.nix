@@ -15,10 +15,9 @@
         pamixer
         swaybg
         inputs.devenv.packages.${pkgs.stdenv.hostPlatform.system}.default
+        inputs.finanzas.packages.${pkgs.stdenv.hostPlatform.system}.default
     ];
     
-    programs.bash.enable = true;
-
     programs.direnv = {
         enable = true;
         nix-direnv.enable = true;

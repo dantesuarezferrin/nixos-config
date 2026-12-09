@@ -24,6 +24,11 @@
             url = "github:AlvaroParker/helium-nix";
             inputs.nixpkgs.follows = "nixpkgs";
         };
+
+        finanzas= {
+            url = "github:dantesuarezferrin/finanzas";
+            inputs.nixpkgs.follows = "nixpkgs";
+        };
     };
 
     outputs = { self, nixpkgs, home-manager, niri, nixvim, ... }@inputs:
@@ -65,6 +70,7 @@
                                 ./modules/home/neovim.nix
                                 ./modules/home/git.nix
                                 ./modules/home/browser.nix
+                                ./modules/home/base.nix
                             ] ++ nixpkgs.lib.optionals hasWayland [
                               ./modules/home/niri.nix
                               ./modules/home/waybar.nix

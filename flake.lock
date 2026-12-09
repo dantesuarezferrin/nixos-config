@@ -43,6 +43,26 @@
         "type": "github"
       }
     },
+    "finanzas": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1794682111,
+        "narHash": "sha256-n1W+o1nrm5wcNgm2jU15Q0h+w2+2y6yDy50yUrTjatM=",
+        "owner": "dantesuarezferrin",
+        "repo": "finanzas",
+        "rev": "f61bcad4837e58282bccf66b0b38c395cef369ae",
+        "type": "github"
+      },
+      "original": {
+        "owner": "dantesuarezferrin",
+        "repo": "finanzas",
+        "type": "github"
+      }
+    },
     "flake-compat": {
       "flake": false,
       "locked": {
@@ -396,6 +416,7 @@
     "root": {
       "inputs": {
         "devenv": "devenv",
+        "finanzas": "finanzas",
         "helium": "helium",
         "home-manager": "home-manager",
         "niri": "niri",
