@@ -102,6 +102,10 @@
           compiler_method = "latexmk";
         };
       };
+
+      nvim-autopairs = {
+        enable = true;
+      };
     };
 
     extraPackages = with pkgs; [
