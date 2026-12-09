@@ -106,8 +106,14 @@
       nvim-autopairs = {
         enable = true;
       };
-    };
 
+      alpha = {
+        enable = true;
+        theme = "dashboard";
+      };
+
+    };
+    
     extraPackages = with pkgs; [
       ripgrep
       fd
