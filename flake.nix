@@ -72,6 +72,7 @@
                                 ./modules/home/browser.nix
                                 ./modules/home/base.nix
                                 ./modules/home/bash.nix
+                                ./modules/home/cursor.nix
                             ] ++ nixpkgs.lib.optionals hasWayland [
                               ./modules/home/niri.nix
                               ./modules/home/waybar.nix
