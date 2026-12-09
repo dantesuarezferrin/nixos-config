@@ -107,7 +107,7 @@
             Mod+W { spawn "helium"; }
 
             XF86MonBrightnessUp     allow-when-locked=true { spawn "brightnessctl" "set" "+5%"; }
-            XF86MonBrightnessDown   allow-when-locked=true { spawn "brightnessctl" "set" "-5%"; }
+            XF86MonBrightnessDown   allow-when-locked=true { spawn "brightnessctl" "set" "5%-"; }
             XF86AudioRaiseVolume    allow-when-locked=true { spawn "pamixer" "-i" "5"; }
             XF86AudioLowerVolume    allow-when-locked=true { spawn "pamixer" "-d" "5"; }
             XF86AudioMute           allow-when-locked=true { spawn "pamixer" "-t"; }
