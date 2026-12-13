@@ -50,11 +50,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796838137,
-        "narHash": "sha256-l18e8gVieIHOgE9xO+k8aOS7lGQEOi4LXy7lnpVHI/o=",
+        "lastModified": 1796840375,
+        "narHash": "sha256-Ur1Wbu+cTmdTrKiZViFVkIZg94Tur5zGw1mS0fgdkXE=",
         "owner": "dantesuarezferrin",
         "repo": "finanzas",
-        "rev": "48c00551a8f168671f4c64b348f056c5b1e3cf8f",
+        "rev": "d1728d5a35e19cdf7b84ce801245d26477e23f41",
         "type": "github"
       },
       "original": {
